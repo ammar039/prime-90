@@ -265,6 +265,17 @@
   .p90-phone{max-width:320px;margin:0 auto;padding:8px;border-radius:40px;background:#22344f;box-shadow:0 30px 60px rgba(0,0,0,.5);}
   .p90 .p90-phone img{width:100%;height:auto;border-radius:32px;}
   @media (min-width:801px){.p90-hero{padding:56px 24px 72px;}.p90-hero-inner{max-width:1080px;}.p90-phone{max-width:300px;}}
+  .p90-warning-box{max-width:720px;margin:0 auto;text-align:center;padding:26px 22px;background:rgba(255,77,94,.06);border:1px solid rgba(255,77,94,.3);border-radius:14px;}
+  .p90-warning-tag{font-size:16px;font-weight:800;color:#FF7381;margin-bottom:8px;}
+  .p90-warning-copy{font-size:20px;line-height:1.7;color:var(--text-muted);margin:0 0 6px;} .p90-warning-copy strong{color:var(--text);}
+  .p90-warning-final{font-size:18px;font-weight:800;color:var(--accent);margin:0;}
+  .p90-day{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:center;}
+  .p90-day-lead{font-size:17px;line-height:1.8;color:var(--text-muted);margin:14px 0 24px;}
+  .p90-day ul{list-style:none;margin:0;padding:0;}
+  .p90-day li{padding:14px 0;border-top:1px solid var(--border);font-size:16px;line-height:1.7;color:var(--text-muted);}
+  .p90-day li b{display:block;font-size:19px;color:var(--text);}
+  @media (max-width:800px){.p90-day .p90-h2,.p90-day-lead{text-align:center;}}
+  @media (min-width:801px){.p90-day{grid-template-columns:minmax(0,1fr) 320px;gap:72px;max-width:1000px;}}
   .p90-shots{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 16px;}
   .p90-shots figure{flex:0 0 min(270px,74vw);margin:0;scroll-snap-align:center;}
   .p90-shots figcaption{margin-top:16px;text-align:center;font-size:16px;line-height:1.6;color:var(--text-muted);}
@@ -297,6 +308,7 @@
       </a>
       <nav class="p90-nav-desktop">
         <a href="#who">لمين</a>
+        <a href="#day">يومك</a>
         <a href="#app">التطبيق</a>
         <a href="#results">قصتي</a>
         <a href="#pricing">الباقات</a>
@@ -307,6 +319,7 @@
     </div>
     <div class="p90-mobmenu" id="mobMenu">
       <a href="#who">لمين</a>
+        <a href="#day">يومك</a>
         <a href="#app">التطبيق</a>
         <a href="#results">قصتي</a>
         <a href="#pricing">الباقات</a>
@@ -330,7 +343,15 @@
     </div>
   </section>
 
-  <section id="who" class="p90-section p90-section-alt">
+  <section id="warning" class="p90-section p90-section-alt">
+    <div class="p90-warning-box">
+      <div class="p90-warning-tag">⚠️ تحذير</div>
+      <p class="p90-warning-copy">لو هدفك <strong>شكل جسم وبس</strong>، فده مش مكانك.</p>
+      <p class="p90-warning-final">عايز جسم أحسن وصحة وطاقة أعلى؟ إنت في مكانك الصح. 🔥</p>
+    </div>
+  </section>
+
+  <section id="who" class="p90-section">
     <div class="p90-section-inner">
       <div class="p90-section-head"><h2 class="p90-h2">أنهي واحد فيهم إنت؟</h2></div>
       <div class="p90-who">
@@ -338,6 +359,22 @@
         <article><h3>موظف</h3><p>تمرين قصير في وقت ثابت، وأكل ونوم يرجّعولك طاقتك بعد الشغل.</p></article>
         <article><h3>كل مرة بتبدأ وتوقف</h3><p>بنبدأ بأقل حاجة تقدر تثبت عليها، وبعدها نزوّد.</p></article>
       </div>
+    </div>
+  </section>
+
+  <section id="day" class="p90-section p90-section-alt">
+    <div class="p90-section-inner p90-day">
+      <div>
+        <h2 class="p90-h2">هنرتّب يومك كله، مش تمرينك بس.</h2>
+        <p class="p90-day-lead">أغلبنا عارف المفروض يعمل إيه. اللي ناقص يوم مترتب يساعده يعمله.</p>
+        <ul>
+          <li><b>الحاجة الجاية بس</b>صلاتك، وجبتك، تمرينك. كل حاجة بتظهرلك في وقتها.</li>
+          <li><b>شغلك ومذاكرتك في الحسبة</b>مهامك جنب تمرينك وأكلك، في نفس اليوم.</li>
+          <li><b>عادات بتتبني واحدة واحدة</b>مية، قراية، ورد القرآن، نوم بدري. إنت بتختار.</li>
+          <li><b>التزامك قدام عينك</b>كل عادة ليها ستريك بيكبر كل يوم بتعملها فيه.</li>
+        </ul>
+      </div>
+      <div class="p90-phone"><img src="app/day.webp" width="640" height="1385" alt="مهام اليوم والعادات في تطبيق PRIME" loading="lazy"></div>
     </div>
   </section>
 
