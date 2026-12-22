@@ -6,8 +6,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap">
-<title>PRIME 90 — Muscle Engineering</title>
-<meta name="description" content="PRIME 90 — نظام تدريب وتغذية ومتابعة كاملة من Muscle Engineering. جسم أحسن، لياقة أعلى، حياة أفضل.">
+<title>PRIME 90 | الرياضة نظام حياة</title>
+<meta name="description" content="متابعة أونلاين بتدخّل الرياضة في يومك: تمرين على قد وقتك، أكل مرن، نوم وعادات، وتطبيق بيقولك الحاجة الجاية. للطلاب والموظفين واللي وقتهم ضيق.">
+<meta property="og:title" content="مش هغيّر جسمك بس، هغيّر يومك">
+<meta property="og:description" content="متابعة أونلاين بتدخّل الرياضة في يومك، على قد وقتك. PRIME 90 من Muscle Engineering.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.muscleengineering.fit/">
   <script>
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -302,6 +306,77 @@
   .p90-pay-next{margin:6px 0 0;font-size:13px;color:var(--text-muted);text-align:center;}
   .p90-pay-next:empty{display:none;}
   .p90 a.p90-pay-ask{display:block;margin-top:2px;padding:4px;font-size:13px;color:var(--text-dim);text-align:center;text-decoration:underline;}
+  .p90-badge,.p90-final-tag{font-family:var(--font-body);letter-spacing:0;font-size:14px;}
+  .p90-badge bdi{font-family:var(--font-display);letter-spacing:.08em;font-size:12px;}
+  .p90-section,.p90-hero{scroll-margin-top:64px;}
+  .p90-hero-inner{gap:40px;}
+  .p90-hero-col{flex:1 1 400px;min-width:0;}
+  @media (max-width:800px){.p90-hero{padding:32px 20px 48px;}.p90-hero-col{flex-basis:100%;text-align:center;}.p90-h1{font-size:36px;margin:20px 0 14px;line-height:1.3;}.p90-hero-sub{margin-bottom:26px;}}
+  @media (min-width:801px){.p90-h1{font-size:54px;line-height:1.25;}}
+
+  .p90-week{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:right;}
+  .p90-week-title{margin:0 0 14px;font-size:18px;font-weight:800;line-height:1.5;}
+  .p90-week-ctrl{display:flex;flex-wrap:wrap;gap:10px 20px;margin-bottom:16px;}
+  .p90-seg{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--text-muted);}
+  .p90 .p90-seg button{min-width:44px;height:44px;border-radius:9px;border:1px solid var(--border);font-weight:800;font-size:15px;color:var(--text-muted);}
+  .p90 .p90-seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0B0500;}
+  .p90-grid{display:grid;grid-template-columns:44px repeat(24,minmax(0,1fr));gap:3px;align-items:center;}
+  .p90-grid b{font-size:13px;font-weight:700;color:var(--text-dim);line-height:1.2;}
+  .p90-grid i{display:block;aspect-ratio:1/1.5;border-radius:2px;background:#4479B3;}
+  .p90-grid i.sl{background:#10213A;} .p90-grid i.wk{background:#1D4270;}
+  .p90-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0;font-size:13px;color:var(--text-muted);}
+  .p90-key span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--c);margin-left:6px;vertical-align:-1px;}
+  .p90-week-out{display:flex;align-items:center;gap:14px;padding-top:14px;border-top:1px solid var(--border-soft);}
+  .p90-week-out strong{font-family:var(--font-display);font-size:36px;line-height:1;color:var(--accent);font-weight:900;direction:ltr;}
+  .p90-week-out p{margin:0;font-size:15px;line-height:1.6;color:var(--text-muted);}
+
+  .p90-who{display:grid;grid-template-columns:1fr;gap:14px;}
+  @media (min-width:801px){.p90-who{grid-template-columns:repeat(3,1fr);gap:18px;}}
+  .p90-who article{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px;}
+  .p90-who h3{margin:0 0 6px;font-size:20px;font-weight:900;}
+  .p90-who q{display:block;quotes:"«" "»";color:var(--text-dim);font-size:15px;margin-bottom:12px;}
+  .p90-who p{margin:0;color:var(--text-muted);font-size:16px;}
+  .p90-not{margin:26px auto 0;max-width:720px;text-align:center;font-size:17px;color:var(--text-muted);}
+  .p90-not strong{color:var(--text);}
+
+  .p90-diff{width:100%;border-collapse:collapse;max-width:960px;margin:0 auto;table-layout:fixed;}
+  .p90-diff th{padding:12px 14px;text-align:right;font-size:16px;font-weight:800;color:var(--text-dim);}
+  .p90-diff td{padding:16px 14px;font-size:16px;line-height:1.6;color:var(--text-dim);border-top:1px solid var(--border-soft);vertical-align:top;}
+  .p90-diff th:last-child{color:#0B0500;background:var(--accent);border-radius:12px 12px 0 0;}
+  .p90-diff td:last-child{color:var(--text);font-weight:700;background:rgba(245,166,35,.09);border-color:rgba(245,166,35,.22);}
+  @media (max-width:600px){.p90-diff td,.p90-diff th{padding:12px 10px;font-size:15px;}}
+
+  .p90-dayrow{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;}
+  .p90-dayrow>*{min-width:0;}
+  @media (min-width:801px){.p90-dayrow{grid-template-columns:1fr 400px;gap:64px;}.p90-dayrow .p90-section-head{align-items:flex-start;text-align:right;}.p90-dayrow .p90-section-sub{text-align:right;}}
+  .p90-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+  @media (min-width:801px){.p90-tabs{justify-content:flex-start;}}
+  .p90 .p90-tabs button{padding:0 18px;height:46px;border-radius:999px;border:1px solid var(--border);font-weight:800;font-size:15px;color:var(--text-muted);}
+  .p90 .p90-tabs button[aria-pressed="true"]{border-color:var(--accent);background:rgba(245,166,35,.12);color:var(--accent);}
+  .p90-phone{width:100%;max-width:380px;margin:0 auto;border-radius:38px;padding:10px;background:#1b2b45;box-shadow:0 30px 60px rgba(0,0,0,.5);}
+  .p90-screen{border-radius:29px;padding:24px 16px 20px;background:linear-gradient(200deg,#4a2c2c 0%,#122a55 26%,#050d1c 72%);}
+  .p90-screen h3{margin:0 4px 14px;font-size:20px;font-weight:900;}
+  .p90-screen ol{list-style:none;margin:0;padding:0;display:grid;gap:9px;}
+  .p90-screen li{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;padding:11px 14px;border-radius:14px;background:rgba(16,30,54,.85);border:1px solid #223c61;}
+  .p90-screen li.now{background:linear-gradient(200deg,#5a3430,#1a3767);border-color:#FF6B2B;}
+  .p90-screen time{font-size:14px;font-weight:700;color:#8FB8F5;direction:ltr;text-align:right;}
+  .p90-screen b{display:block;font-size:16px;line-height:1.4;} .p90-screen small{display:block;font-size:13px;color:#B9C6D8;line-height:1.5;}
+  .p90-sample{text-align:center;font-size:13px;color:var(--text-dim);margin:12px 0 0;}
+
+  .p90-storyrow{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;}
+  @media (min-width:801px){.p90-storyrow{grid-template-columns:minmax(0,480px) 1fr;gap:56px;}}
+  .p90-storyrow .p90-before-after{margin:0;}
+  .p90-storytext p{margin:0 0 14px;font-size:17px;line-height:1.9;color:var(--text-muted);}
+  .p90-storytext p.big{font-size:21px;font-weight:800;color:var(--text);line-height:1.6;}
+
+  .p90-steps{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:1fr;gap:12px;}
+  @media (min-width:640px){.p90-steps{grid-template-columns:repeat(2,1fr);}}
+  @media (min-width:1000px){.p90-steps{grid-template-columns:repeat(4,1fr);}}
+  .p90-steps li{padding:18px;border-radius:14px;background:var(--surface);border:1px solid var(--border);}
+  .p90-steps b{display:block;font-size:18px;font-weight:800;margin-bottom:4px;} .p90-steps span{font-size:15px;color:var(--text-muted);line-height:1.7;}
+  .p90-h3{text-align:center;font-size:22px;font-weight:800;margin:0 0 22px;}
+  .p90-compare th:last-child{white-space:nowrap;}
+  @media (min-width:900px){.p90-plans{flex-direction:row;align-items:stretch;max-width:960px;}.p90-plan{flex:1 1 0;display:flex;flex-direction:column;}.p90-plan-pricebox{margin-top:auto;}}
 </style>
 
 <div class="p90" dir="rtl" lang="ar">
@@ -311,76 +386,116 @@
       <a href="#top" class="p90-logo">
         <div class="p90-logo-col">
           <span class="p90-logo-en">MUSCLE ENGINEERING</span>
-          <span class="p90-logo-ar">هتتمرن عشان صحتك</span>
+          <span class="p90-logo-ar">الرياضة نظام حياة</span>
         </div>
       </a>
       <nav class="p90-nav-desktop">
-        <a href="#system">السيستم</a>
-        <a href="#results">النتايج</a>
+        <a href="#who">لمين</a>
+        <a href="#system">الفرق</a>
+        <a href="#day">يومك معايا</a>
+        <a href="#results">قصتي</a>
         <a href="#pricing">الباقات</a>
-        <a href="#journey">الرحلة</a>
         <a href="#faq">الأسئلة</a>
       </nav>
-      <a class="p90-navcta" href="#pricing">ابدأ رحلتك 💪</a>
+      <a class="p90-navcta" href="#pricing">ابدأ رحلتك</a>
       <button class="p90-burger" id="burgerBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
     <div class="p90-mobmenu" id="mobMenu">
-      <a href="#system">السيستم</a>
-      <a href="#results">النتايج</a>
-      <a href="#pricing">الباقات</a>
-      <a href="#journey">الرحلة</a>
-      <a href="#faq">الأسئلة</a>
-      <a class="p90-mobcta" href="#pricing">ابدأ رحلتك 💪</a>
+      <a href="#who">لمين</a>
+        <a href="#system">الفرق</a>
+        <a href="#day">يومك معايا</a>
+        <a href="#results">قصتي</a>
+        <a href="#pricing">الباقات</a>
+        <a href="#faq">الأسئلة</a>
+      <a class="p90-mobcta" href="#pricing">ابدأ رحلتك</a>
     </div>
   </header>
 
   <section id="top" class="p90-hero">
     <div class="p90-hero-inner">
       <div class="p90-hero-col">
-        <div class="p90-badge"><span class="p90-badge-dot"></span><span>PRIME 90 · أماكن محدودة</span></div>
-        <h1 class="p90-h1">هتتمرن عشان <span class="p90-accent-grad">صحتك وإنتاجيتك</span><br>مش عشان الشكل بس.</h1>
-        <p class="p90-hero-sub">جسم أحسن نتيجة طبيعية... بس هدفنا أبعد: تعيش أحسن، تتحرك أحسن، وتنجز أكتر.</p>
+        <div class="p90-badge"><span class="p90-badge-dot"></span><span>متابعة أونلاين 90 يوم، والأماكن محدودة</span></div>
+        <h1 class="p90-h1">مش هغيّر جسمك بس، <span class="p90-accent-grad" style="font-size:1em;">هغيّر يومك.</span></h1>
+        <p class="p90-hero-sub">للطالب والموظف وكل واحد وقته ضيق. تمرين على قد وقتك، أكل من غير حرمان، ونوم وعادات بتثبت. الرياضة تبقى جزء من يومك، مش حاجة زيادة عليه.</p>
         <div class="p90-hero-ctas">
-          <a class="p90-btn p90-btn-primary" href="#pricing">
-            ابدأ رحلتك 💪
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-          </a>
-          <a class="p90-btn p90-btn-ghost" href="#pricing">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
-            شوف الباقات
-          </a>
+          <a class="p90-btn p90-btn-primary" href="#pricing">ابدأ رحلتك <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></a>
+          <a class="p90-btn p90-btn-ghost" href="#day">شوف يومك هيبقى إزاي</a>
+        </div>
+      </div>
+      <div class="p90-hero-col">
+        <div class="p90-week">
+          <h2 class="p90-week-title">التمرين بيضيّع وقتك؟ تعالى نحسبها.</h2>
+          <div class="p90-week-ctrl">
+            <div class="p90-seg" id="wkDays" role="group" aria-label="كام يوم في الأسبوع"><span>أيام</span></div>
+            <div class="p90-seg" id="wkMins" role="group" aria-label="مدة التمرينة بالدقيقة"><span>دقايق</span></div>
+          </div>
+          <div class="p90-grid" id="wkGrid" role="img" aria-label="أسبوع كامل مقسوم ساعات، ووقت التمرين فيه جزء صغير جداً"></div>
+          <div class="p90-key"><span style="--c:#10213A">نوم</span><span style="--c:#1D4270">شغل أو دراسة</span><span style="--c:#4479B3">باقي يومك</span><span style="--c:#F5A623">تمرين</span></div>
+          <div class="p90-week-out" aria-live="polite"><strong id="wkPct"></strong><p id="wkText"></p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="warning" class="p90-section p90-section-alt">
-    <div class="p90-warning-box">
-      <div class="p90-warning-tag">⚠️ تحذير</div>
-      <p class="p90-warning-copy">لو هدفك <strong style="color:var(--text);">شكل جسم وبس</strong>، فده مش مكانك.</p>
-      <p class="p90-warning-final">عايز جسم أحسن وصحة وطاقة أعلى؟ إنت في مكانك الصح. 🔥</p>
+  <section id="who" class="p90-section p90-section-alt">
+    <div class="p90-section-inner">
+      <div class="p90-section-head"><h2 class="p90-h2">أنهي واحد فيهم إنت؟</h2></div>
+      <div class="p90-who">
+        <article><h3>الطالب</h3><q>عندي محاضرات ومذاكرة، ألحق أتمرن إمتى؟</q><p>جدولك بيمشي مع محاضراتك، وبيخف في الامتحانات بدل ما يقف.</p></article>
+        <article><h3>الموظف</h3><q>برجع من الشغل مفيش فيا نفس.</q><p>بنبدأ من نومك وأكلك وحركتك، وبعدها تمرين قصير في وقت ثابت تقدر عليه.</p></article>
+        <article><h3>اللي كل مرة بيبدأ ويوقف</h3><q>أسبوعين حماس، وبعدها برجع لنقطة الصفر.</q><p>المشكلة مش في إرادتك، الخطة كانت أكبر من يومك. هنبدأ بأقل حاجة تقدر تثبت عليها ونزوّد.</p></article>
+      </div>
+      <p class="p90-not">لو هدفك <strong>شكل جسم وبس</strong>، فده مش مكانك. الجسم الأحسن هييجي، بس هو النتيجة مش الهدف.</p>
     </div>
   </section>
 
   <section id="system" class="p90-section">
     <div class="p90-section-inner">
       <div class="p90-section-head">
-        <span class="p90-eyebrow"><span class="p90-eyebrow-rule"></span>THE SYSTEM<span class="p90-eyebrow-rule"></span></span>
-        <h2 class="p90-h2">السيستم اللي انت داخل عليه — <span class="p90-accent">PRIME 90</span></h2>
+        <h2 class="p90-h2">التمرين بيتفصّل على يومك، مش يومك على التمرين.</h2>
+        <p class="p90-section-sub">ده الفرق بين إنك تاخد جدول، وإنك تبني نظام تعيش بيه.</p>
       </div>
+      <table class="p90-diff">
+        <thead><tr><th>جدول تمرين ودايت وخلاص</th><th>المتابعة معايا</th></tr></thead>
+        <tbody>
+          <tr><td>خطة ثابتة، ويومك هو اللي يتظبط عليها</td><td>بنبدأ من مواعيدك ونومك، والخطة تتبني عليهم</td></tr>
+          <tr><td>أكل محدد، يا تلتزم بيه يا تبوّظ الدايت</td><td>نظام مرن، تبدّل أي أكلة بأكلة زيها</td></tr>
+          <tr><td>بيقيس وزنك وشكلك بس</td><td>بنتابع النوم والطاقة والتمرين والأكل والعادات</td></tr>
+          <tr><td>ملفات وصور تتوه في الموبايل</td><td>تطبيق واحد بيقولك الحاجة الجاية في يومك</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="day" class="p90-section p90-section-alt">
+    <div class="p90-section-inner p90-dayrow">
+      <div>
+        <div class="p90-section-head">
+          <h2 class="p90-h2">يومك كله في تطبيق واحد</h2>
+          <p class="p90-section-sub">تمرينك وأكلك، وصلاتك وأذكارك، وعاداتك ومهامك. تفتحه يقولك الحاجة الجاية بس، وكل يوم تلتزم فيه بيتحسب لك.</p>
+        </div>
+        <div class="p90-tabs" id="dayTabs" role="group" aria-label="اختار يوم"></div>
+      </div>
+      <div>
+        <div class="p90-phone"><div class="p90-screen"><h3 id="dayTitle"></h3><ol id="dayList"></ol></div></div>
+        <p class="p90-sample">يوم للتوضيح. مواعيدك إنت بتتحدد معاك.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="p90-section">
+    <div class="p90-section-inner">
+      <div class="p90-section-head"><h2 class="p90-h2">أربع حاجات بنشتغل عليها مع بعض</h2></div>
       <div class="p90-pillars" id="pillarsGrid"></div>
-      <div class="p90-formula">جسم أقوى + نوم أحسن + يوم منظم = <span class="p90-accent">طاقة وتركيز أعلى</span>.</div>
     </div>
   </section>
 
   <section id="results" class="p90-section p90-section-alt">
     <div class="p90-section-inner">
-      <div class="p90-section-head">
-        <span class="p90-eyebrow"><span class="p90-eyebrow-rule"></span>RESULTS<span class="p90-eyebrow-rule"></span></span>
-        <h2 class="p90-h2">النتايج <span class="p90-accent">بتتكلم</span></h2>
-      </div>
-      <div class="p90-before-after" style="max-width:560px;margin-inline:auto;">
-        <div class="p90-ba-head"><span class="p90-ba-dot"></span><span class="p90-ba-label">BEFORE / AFTER</span></div>
+      <div class="p90-section-head"><h2 class="p90-h2">جرّبته على نفسي الأول</h2></div>
+      <div class="p90-storyrow">
+      <div class="p90-before-after">
+        
         <div style="display:grid;grid-template-columns:1fr 1fr;">
           <div style="position:relative;border-left:1px solid var(--border-soft);">
             <span style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:var(--text-muted);font-size:10px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.05em;z-index:1;">قبل</span>
@@ -391,37 +506,47 @@
             <span style="position:absolute;top:10px;right:10px;background:rgba(245,166,35,.9);color:#0B0500;font-size:10px;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.05em;">بعد</span>
           </div>
         </div>
-        <details class="p90-story">
-          <summary>اقرأ القصة كاملة</summary>
-          <p style="color:var(--text-muted);font-size:15px;line-height:1.8;margin:0 0 14px;text-align:right;">هنا بدأت القصه المشكله مش في شكل جسمي بغيدا عن الشكل دهون و كتله عضليه قليله جدا<br>لاكن لياقه مفيش و طاقه على مدار اليوم صفر<br>تضييع وقت كتيير ومفيش روتين صحي</p>
-          <p style="color:var(--text-muted);font-size:15px;line-height:1.8;margin:0;text-align:right;">هنا التغيير مش بس في الشكل والعضلات، دي قصة ورحلة وراها تغييرات كتير.<br>مش جاي أقولك إني عملت تحول أسطوري في الشكل — هو فعلاً تحول قوي، بس الفكرة مش بس في الشكل، الشكل والعضلة هتيجي مع الالتزام.<br>اللي حصل هو رحلة طويلة جربت وغلطت واتعلمت.<br>واللي جاي أنقله لك تجربة غيّرت من شكل جسمي، عقليتي، لياقتي، مرونتي، ومستواي الرياضي — والأهم إنها ساعدتني في رحلتي كمهندس، مجتش على دراستي، بالعكس ساعدتني.<br>دلوقتي جه دورك تكتب قصتك — بس المرة دي أنا جاي أنقلك تجاربي الناجحة عشان متضيعش وقتك في تجارب فاشلة.</p>
-        </details>
       </div>
-      <div class="p90-results-cta">
-        <a class="p90-btn p90-btn-ghost" href="#pricing">
-          جاهز أبدأ رحلتي
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-        </a>
+      <div class="p90-storytext">
+        <p class="big">أنا عمار. بدأت وأنا بدرس هندسة، مفيش لياقة، وطاقتي على مدار اليوم صفر.</p>
+        <p>المشكلة مكنتش في شكل جسمي بس. كنت بضيّع وقت كتير ومعنديش روتين صحي. جربت وغلطت واتعلمت.</p>
+        <p>اللي اتغيّر مش الشكل بس: عقليتي ولياقتي ومرونتي ومستواي الرياضي. والأهم إن التمرين مجاش على دراستي، بالعكس ساعدني فيها.</p>
+        <p>دلوقتي بنقلك اللي نجح معايا، عشان متضيعش وقتك في اللي منجحش.</p>
+        <a class="p90-btn p90-btn-ghost" href="#pricing">جه دورك تكتب قصتك <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></a>
+      </div>
       </div>
     </div>
   </section>
 
-  <section id="pricing" class="p90-section">
+  <section id="journey" class="p90-section">
+    <div class="p90-section-inner">
+      <div class="p90-section-head"><h2 class="p90-h2">هنمشي مع بعض إزاي</h2></div>
+      <ol class="p90-steps">
+        <li><b>تشترك</b><span>تختار باقتك وتبعت الإيصال على واتساب.</span></li>
+        <li><b>تحكيلي عن يومك</b><span>فورم عن مواعيدك ونومك وأكلك وهدفك وتمرينك قبل كده.</span></li>
+        <li><b>تستلم نظامك</b><span>التمرين والأكل على التطبيق خلال 72 ساعة من الفورم.</span></li>
+        <li><b>نتابع ونعدّل</b><span>تقرير كل أسبوع وكل شهر، والخطة تتغير لما ظروفك تتغير.</span></li>
+      </ol>
+      <h3 class="p90-h3">وده اللي بيحصل في الـ 90 يوم</h3>
+      <div class="p90-journey-wrap" id="journeyList"></div>
+    </div>
+  </section>
+
+  <section id="pricing" class="p90-section p90-section-alt">
     <div class="p90-section-inner">
       <div class="p90-section-head">
-        <span class="p90-eyebrow"><span class="p90-eyebrow-rule"></span>PRICING<span class="p90-eyebrow-rule"></span></span>
         <h2 class="p90-h2">اختار <span class="p90-accent">اللي يناسبك</span></h2>
       </div>
       <div class="p90-plans">
         <div class="p90-plan p90-plan-prime">
-          <div class="p90-plan-badge">الأكثر طلباً ⭐</div>
+          <div class="p90-plan-badge">المتابعة الكاملة</div>
           <div class="p90-plan-tag">PRIME 90</div>
           <div class="p90-plan-title">التحول الكامل</div>
           <p class="p90-plan-desc">بمتابعة يومية وتقارير أسبوعية وشهرية</p>
           <div class="p90-plan-feats">
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>جدول تمرين جيم ولياقة ومرونة مخصص</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>نظام غذائي مرن</div>
-            <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>سيستم تتبع يومي وبناء عادات صحية</div>
+            <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>تطبيق PRIME لتتبع يومك وعاداتك</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>تقارير أسبوعية وشهرية</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>رد يومي على أسئلتك</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>مكالمة شهرية لتعديل الخطط</div>
@@ -429,10 +554,10 @@
           <div class="p90-plan-pricebox">
             <div class="p90-plan-term">3 شهور كاملة · دفعة واحدة</div>
             <div><span class="p90-price-old">1,500</span><div class="p90-price-new">999 <span class="p90-price-cur">ج.م</span></div></div>
-            <div class="p90-plan-note">📍 أماكن محدودة — بتقفل لما تكمل</div>
+            <div class="p90-plan-note">الأماكن محدودة، وبتقفل لما تكمل</div>
           </div>
           <a class="p90-plan-cta" href="#pricing" data-checkout="prime">
-            احجز مكانك في PRIME 💪
+            احجز مكانك في PRIME
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
           </a>
         </div>
@@ -443,7 +568,7 @@
           <div class="p90-plan-feats">
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>جدول تمرين جيم ولياقة ومرونة مخصص</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>نظام غذائي مرن</div>
-            <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>سيستم تتبع يومي وبناء عادات صحية</div>
+            <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>تطبيق PRIME لتتبع يومك وعاداتك</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>تقارير أسبوعية وشهرية</div>
             <div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2CCB82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>رد خلال 3-5 أيام</div>
             <div class="off"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF4D5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg><s>مكالمة شهرية</s></div>
@@ -471,21 +596,9 @@
     </div>
   </section>
 
-  <section id="journey" class="p90-section p90-section-alt">
-    <div class="p90-journey-wrap">
-      <div class="p90-section-head">
-        <span class="p90-eyebrow"><span class="p90-eyebrow-rule"></span>THE JOURNEY<span class="p90-eyebrow-rule"></span></span>
-        <h2 class="p90-h2">رحلة الـ <span class="p90-accent">90 يوم</span></h2>
-        <p class="p90-section-sub">3 مراحل، كل واحدة بتبني على اللي قبلها.</p>
-      </div>
-      <div id="journeyList"></div>
-    </div>
-  </section>
-
   <section id="faq" class="p90-section">
     <div class="p90-section-inner" style="max-width:720px;">
       <div class="p90-section-head">
-        <span class="p90-eyebrow"><span class="p90-eyebrow-rule"></span>FAQ<span class="p90-eyebrow-rule"></span></span>
         <h2 class="p90-h2">أسئلة <span class="p90-accent">بتتسأل كتير</span></h2>
       </div>
       <div class="p90-faq-wrap" id="faqList"></div>
@@ -494,20 +607,20 @@
 
   <section id="cta" class="p90-section p90-section-alt p90-final">
     <div class="p90-final-inner">
-      <span class="p90-final-tag">الآن أو بعدين؟</span>
-      <h2 class="p90-final-h2">قرار هتفتكره <span class="p90-accent">بعد 90 يوم.</span></h2>
-      <p class="p90-final-sub">مش هتتمرن سنة تانية على الفاضي — كل أسبوع هتشوف رقم بيتحسّن.</p>
+      <span class="p90-final-tag">دلوقتي ولا بعدين؟</span>
+      <h2 class="p90-final-h2">التمرين مش بياخد من يومك، التمرين بيشيل يومك.</h2>
+      <p class="p90-final-sub">ابدأ بأقل حاجة تقدر تثبت عليها، والباقي نبنيه مع بعض.</p>
       <a class="p90-btn p90-btn-primary" href="#pricing" data-checkout="prime">
-        ادفع وابدأ 🔥
+        اشترك وابدأ
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
       </a>
-      <div class="p90-final-handle">@muscle_engineeringg</div>
+      <div class="p90-final-handle"><bdi>@muscle_engineeringg</bdi></div>
     </div>
   </section>
 
   <footer class="p90-footer">
     <div class="p90-footer-en">MUSCLE ENGINEERING</div>
-    <div class="p90-footer-sub">@muscle_engineeringg · PRIME 90</div>
+    <div class="p90-footer-sub"><bdi>@muscle_engineeringg</bdi> · PRIME 90</div>
   </footer>
 
   <div class="p90-fab-wrap">
@@ -581,10 +694,10 @@
   }
 
   var pillars = [
-    {icon:['dumbbell','#F5A623'],en:'BODY',ar:'جسمك',body:'عضل أقوى ودهون أقل.'},
+    {icon:['dumbbell','#F5A623'],en:'BODY',ar:'جسمك',body:'عضل أقوى ودهون أقل، من غير حرمان.'},
     {icon:['trending-up','#F5A623'],en:'PERFORMANCE',ar:'مستواك الرياضي',body:'قوة ومرونة وتحمّل.'},
     {icon:['moon','#F5A623'],en:'LIFESTYLE',ar:'يومك وعاداتك',body:'نوم وأكل وروتين منظم.'},
-    {icon:['brain','#F5A623'],en:'FOCUS',ar:'تركيزك وإنتاجيتك',body:'إنجاز أعلى في شغلك ودراستك.'}
+    {icon:['brain','#F5A623'],en:'FOCUS',ar:'تركيزك وإنتاجيتك',body:'طاقة تكفي شغلك ودراستك لآخر اليوم.'}
   ];
   var pillarsGrid = document.getElementById('pillarsGrid');
   pillars.forEach(function(p){
@@ -601,7 +714,7 @@
   var comparison = [
     {label:'جدول تمرين جيم ولياقة ومرونة', basic:true},
     {label:'نظام غذائي مرن', basic:true},
-    {label:'سيستم تتبع يومي وبناء عادات', basic:true},
+    {label:'تطبيق PRIME لتتبع يومك وعاداتك', basic:true},
     {label:'تقارير أسبوعية وشهرية', basic:true},
     {label:'رد يومي على أسئلتك', basic:false},
     {label:'مكالمة شهرية لتعديل الخطط', basic:false}
@@ -632,9 +745,9 @@
   });
 
   var journey = [
-    {num:'01', en:'FOUNDATION', ar:'التأسيس', days:'يوم 1–30', body:'تكنيك وعادات ونوم وأكل.'},
-    {num:'02', en:'BUILD', ar:'التصعيد', days:'يوم 31–60', body:'أحمال أعلى ولياقة ومرونة.'},
-    {num:'03', en:'PRIME', ar:'الذروة', days:'يوم 61–90', body:'أقصى نتائج وتثبيت اللايف ستايل.'}
+    {num:'01', en:'FOUNDATION', ar:'التأسيس', days:'يوم 1–30', body:'نثبّت مواعيدك: نوم وأكل وحركة، وتتعلم التمرين صح.'},
+    {num:'02', en:'BUILD', ar:'التصعيد', days:'يوم 31–60', body:'الروتين ثبت، ف نزوّد الأحمال واللياقة والمرونة.'},
+    {num:'03', en:'PRIME', ar:'الذروة', days:'يوم 61–90', body:'أعلى مستوى ليك، ونظام تقدر تكمّل بيه لوحدك.'}
   ];
   var journeyList = document.getElementById('journeyList');
   journey.forEach(function(ph){
@@ -656,9 +769,11 @@
   });
 
   var faqs = [
-    {q:'مشغول ومش هلحق؟', a:'في الحقيقه ده سبب انك تشترك مش تاجل لان لو مشيت بنفس المنطق ده هتفضل مكانك دايما و كمان السيستيم معمول ان الرياضه تنظم وقتك و تناسب ظروف يومك و تكون مرنه مع شغلك او دراستك تحقق اهدافك في الشغل و كمان تبني جسمك و الرياضه هتساعدك تنظم وقتك اكتر مش هتضيع وقت زي ما انت فاكر'},
-    {q:'جربت كوتشات قبل كده ومكملتش؟', a:'في الحقيقه دي مش خدمه تدريب اونلاين تقليديه جداول و متابعه بس اكيد الجداول و المتابعه جزء من الخدمه بسس فيه اهم ان كل حاجه تكون متفصله على ظروف حياتك تناسب اهدافك تقدر تتاقلم مع التمرين في كل الاوقات و الظروف لان كل حاجه مرنه تقدر تظبطها على حسب الفتره الي انت فيها'},
-    {q:'90 يوم كتير؟', a:'دي أقل مدة علمية لتحول حقيقي يبان ويثبت — مش وعود سريعة بتروح بسرعة.'},
+    {q:'مشغول ومش هلحق؟', a:'في الحقيقة ده سبب إنك تبدأ، مش سبب إنك تأجل. 3 تمرينات في الأسبوع، كل واحدة نص ساعة، يعني أقل من 1% من أسبوعك. والخطة بتتبني على مواعيد شغلك أو دراستك، وبتتعدل لما يومك يتغير.'},
+    {q:'جربت كوتشات قبل كده ومكملتش؟', a:'غالباً الخطة كانت حلوة بس مش على قد يومك. هنا الجداول جزء من الخدمة مش كلها. الأساس إن كل حاجة متفصّلة على ظروفك ومرنة، ف لما الدنيا تزحم بنعدّل الخطة بدل ما توقف.'},
+    {q:'لازم جيم؟', a:'لأ. بتقولّي في الفورم المتاح عندك، جيم أو بيت أو جري، والتمرين بيتبني عليه.'},
+    {q:'لازم أوزن أكلي وأحسب سعرات؟', a:'نظامك بيوصلك جاهز بالكميات، وتقدر تبدّل أي أكلة بأكلة زيها من التطبيق. حساب السعرات اختياري.'},
+    {q:'ليه 90 يوم؟', a:'عشان العادة محتاجة وقت. في دراسة من جامعة UCL في لندن، العادة الجديدة خدت في المتوسط 66 يوم لحد ما بقت تلقائية، وبتفرق من شخص للتاني. الـ 90 يوم بتدينا وقت نثبّتها ونبني عليها.'},
     {q:'سياسات الاشتراك', a:'1- مينفعش ترجع الاشتراك بعد استلام الجداول.\n2- مينفعش توقف الاشتراك إلا لأسباب صحية وظروف خارجة عن إرادتك.'}
   ];
   var faqList = document.getElementById('faqList');
@@ -928,6 +1043,67 @@
     var plan = PLANS[currentPlan];
     track('Lead', {content_name: planLabel(plan), value: plan.price, currency: 'EGP'});
   });
+})();
+</script>
+<script>
+(function(){
+  var DAYS = ['سبت','حد','اتنين','تلات','أربع','خميس','جمعة'];
+  var PICK = {2:[0,3],3:[0,2,4],4:[0,1,3,4],5:[0,1,2,4,5]};
+  var days = 3, mins = 30;
+  var grid = document.getElementById('wkGrid');
+  function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; }
+  function choices(id, values, get, set){
+    var box = document.getElementById(id);
+    values.forEach(function(v){
+      var b = el('button', '', String(v)); b.type = 'button';
+      b.addEventListener('click', function(){ set(v); draw(); });
+      box.appendChild(b);
+    });
+    return function(){ box.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(get()) === b.textContent ? 'true' : 'false'); }); };
+  }
+  var markDays = choices('wkDays', [2,3,4,5], function(){ return days; }, function(v){ days = v; });
+  var markMins = choices('wkMins', [30,45,60], function(){ return mins; }, function(v){ mins = v; });
+  function draw(){
+    grid.textContent = '';
+    DAYS.forEach(function(name, d){
+      grid.appendChild(el('b', '', name));
+      for(var h = 0; h < 24; h++){
+        var c = el('i', (h < 7 || h === 23) ? 'sl' : (d > 0 && d < 6 && h >= 9 && h < 17) ? 'wk' : '');
+        if(h === 19 && PICK[days].indexOf(d) > -1) c.style.background = 'linear-gradient(to left, #F5A623 ' + (mins/60*100) + '%, #4479B3 0)';
+        grid.appendChild(c);
+      }
+    });
+    var total = days * mins, h = Math.floor(total/60), m = total % 60;
+    var hours = h === 0 ? '' : h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : h + ' ساعات';
+    var rest = m === 0 ? '' : m === 30 ? 'نص' : m === 15 ? 'ربع' : m === 45 ? '45 دقيقة' : m + ' دقيقة';
+    document.getElementById('wkPct').textContent = (total/10080*100).toFixed(1) + '%';
+    document.getElementById('wkText').textContent = 'من أسبوعك بس. يعني ' + hours + (rest ? ' و' + rest : '') + ' تمرين من 168 ساعة.';
+    markDays(); markMins();
+  }
+  draw();
+
+  var PLANS = [
+    {tab:'يوم طالب', rows:[['7:00','تشيك إن الصبح','نمت قد إيه، وطاقتك عاملة إيه'],['7:30','الفطار','من نظامك، وتقدر تبدّله'],['12:30','صلاة الضهر','وسناك بين المحاضرات'],['5:00','تمرين النهارده','45 دقيقة، والأوزان متسجلة',1],['8:00','مذاكرة','مهمة إنت حاططها ليومك'],['11:00','أذكار المساء وتقفل يومك','يوم كمان اتحسب لك']]},
+    {tab:'يوم موظف', rows:[['6:30','تشيك إن الصبح','نمت قد إيه، وطاقتك عاملة إيه'],['7:00','الفطار','قبل ما تنزل الشغل'],['3:00','الغدا','من نظامك، أو أكلة زيه في الشغل'],['7:00','تمرين النهارده','45 دقيقة وتكون خلصت',1],['9:30','قراية 10 صفحات','عادة إنت اخترتها'],['11:00','أذكار المساء وتقفل يومك','يوم كمان اتحسب لك']]},
+    {tab:'يوم زحمة', rows:[['7:00','تشيك إن الصبح','نومك كان قليل، سجّله'],['7:30','الفطار','أسرع اختيار في نظامك'],['2:00','مشي في البريك','حركة بدل ما اليوم يضيع',1],['8:00','العشا','بدّله باللي موجود في البيت'],['10:30','التمرين اتنقل','ليوم تاني في نفس الأسبوع'],['11:00','نوم بدري','عشان بكرة يبقى أحسن']]}
+  ];
+  var tabs = document.getElementById('dayTabs'), list = document.getElementById('dayList');
+  function show(i){
+    document.getElementById('dayTitle').textContent = PLANS[i].tab;
+    tabs.querySelectorAll('button').forEach(function(b, n){ b.setAttribute('aria-pressed', n === i ? 'true' : 'false'); });
+    list.textContent = '';
+    PLANS[i].rows.forEach(function(r){
+      var li = el('li', r[3] ? 'now' : ''), box = el('div');
+      box.appendChild(el('b', '', r[1])); box.appendChild(el('small', '', r[2]));
+      li.appendChild(el('time', '', r[0])); li.appendChild(box); list.appendChild(li);
+    });
+  }
+  PLANS.forEach(function(p, i){
+    var b = el('button', '', p.tab); b.type = 'button';
+    b.addEventListener('click', function(){ show(i); });
+    tabs.appendChild(b);
+  });
+  show(0);
 })();
 </script>
 </body>
