@@ -129,48 +129,13 @@
   .p90-section-alt{background:var(--surface-alt);}
   .p90-section-inner{max-width:1180px;margin:0 auto;}
   .p90-section-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:28px;}
-  .p90-eyebrow{font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px;}
-  .p90-eyebrow-rule{width:24px;height:1px;background:var(--accent);opacity:.6;}
   .p90-h2{font-weight:800;color:var(--text);line-height:1.3;margin:0;font-size:28px;text-wrap:balance;}
   @media (min-width:801px){.p90-h2{font-size:38px;}}
   .p90-h2 .p90-accent{color:var(--accent);}
   .p90-section-sub{color:var(--text-dim);font-size:16px;max-width:640px;line-height:1.7;text-align:center;}
 
-  .p90-warning-box{max-width:720px;margin:0 auto;text-align:center;padding:24px;background:rgba(255,77,94,.04);border:1px solid rgba(255,77,94,.2);border-radius:14px;}
-  .p90-warning-tag{font-family:var(--font-display);font-size:13px;letter-spacing:.25em;color:var(--red);margin-bottom:10px;}
-  .p90-warning-copy{font-size:17px;line-height:1.7;color:var(--text-muted);margin:0 0 8px;}
-  .p90-warning-final{font-size:16px;font-weight:800;color:var(--accent);margin:0;}
-
-  .p90-pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
-  @media (min-width:560px){.p90-pillars{grid-template-columns:repeat(2,1fr);}}
-  @media (min-width:1000px){.p90-pillars{grid-template-columns:repeat(4,1fr);}}
-  .p90-pillar{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 14px;transition:transform .22s, border-color .22s, box-shadow .22s;}
-  .p90-pillar:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 24px 50px rgba(0,0,0,.5), 0 0 0 1px rgba(245,166,35,.2);}
-  .p90-pillar-icon{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,rgba(245,166,35,.15),rgba(245,166,35,.04));border:1px solid rgba(245,166,35,.25);display:flex;align-items:center;justify-content:center;margin-bottom:22px;}
-  .p90-pillar-en{font-family:var(--font-display);font-weight:800;font-size:11px;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;margin:0 0 8px;}
-  .p90-pillar-ar{font-size:18px;font-weight:800;line-height:1.35;color:var(--text);margin:0 0 6px;}
-  .p90-pillar-body{color:var(--text-dim);font-size:14px;line-height:1.6;margin:0;}
-  .p90-formula{margin-top:28px;padding:18px 24px;background:linear-gradient(135deg,rgba(245,166,35,.12),rgba(245,166,35,.04));border:1px solid rgba(245,166,35,.25);border-radius:10px;text-align:center;font-size:17px;font-weight:700;color:var(--text);}
-
-
   .p90-before-after{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:28px;}
-  .p90-ba-head{background:linear-gradient(90deg,#0d1f3c,#0a1628);padding:8px 14px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);}
-  .p90-ba-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
-  .p90-ba-label{font-family:var(--font-display);font-size:10px;letter-spacing:.15em;color:var(--blue);}
-  .p90-ba-body{height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-dim);font-size:13px;border-top:1px dashed var(--border);margin:10px;border-radius:10px;}
 
-  .p90-testimonials{display:grid;grid-template-columns:1fr;gap:18px;}
-  @media (min-width:640px){.p90-testimonials{grid-template-columns:repeat(3,1fr);}}
-  .p90-testimonial{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;}
-  .p90-stars{display:flex;gap:3px;}
-  .p90-testimonial p{color:var(--text-muted);font-size:14px;line-height:1.7;margin:0;}
-  .p90-testimonial-who{display:flex;align-items:center;gap:10px;}
-  .p90-avatar{width:36px;height:36px;border-radius:999px;background:linear-gradient(135deg,rgba(245,166,35,.25),rgba(245,166,35,.06));border:1px solid rgba(245,166,35,.3);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;}
-  .p90-testimonial-name{font-weight:700;font-size:14px;color:var(--text);}
-  .p90-story{padding:14px 18px;border-top:1px solid var(--border-soft);}
-  .p90-story summary{cursor:pointer;text-align:center;font-weight:800;font-size:15px;color:var(--accent);}
-  .p90-story[open] summary{margin-bottom:12px;}
-  .p90-results-cta{text-align:center;margin-top:28px;}
 
   .p90-plans{display:flex;flex-direction:column;gap:20px;max-width:480px;margin:0 auto;}
   .p90-plan{background:linear-gradient(180deg,#0E1B30 0%,#0A1628 100%);border-radius:14px;padding:32px;position:relative;}
@@ -204,29 +169,6 @@
   .p90-plan-basic .p90-plan-cta{background:rgba(255,255,255,.04);color:var(--text);border:1px solid var(--border);transition:all .14s;}
   .p90-plan-basic .p90-plan-cta:hover{border-color:var(--accent);background:rgba(245,166,35,.08);color:var(--accent);}
 
-
-  .p90-compare-wrap{max-width:680px;margin:32px auto 0;overflow-x:auto;}
-  .p90-compare{width:100%;border-collapse:collapse;font-size:14px;}
-  .p90-compare th{text-align:center;padding:10px 12px;font-weight:600;}
-  .p90-compare th:first-child{text-align:right;color:var(--text-dim);}
-  .p90-compare th:nth-child(2){color:var(--blue);}
-  .p90-compare th:last-child{color:var(--accent);}
-  .p90-compare thead tr{border-bottom:1px solid var(--border);}
-  .p90-compare tbody tr{border-bottom:1px solid var(--border-soft);}
-  .p90-compare td{padding:10px 12px;color:var(--text-muted);}
-  .p90-compare td:not(:first-child){text-align:center;}
-
-  .p90-journey-wrap{max-width:820px;margin:0 auto;}
-  .p90-journey-item{display:flex;gap:14px;padding-bottom:12px;}
-  .p90-journey-marker{display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
-  .p90-journey-num{width:52px;height:52px;border-radius:999px;background:linear-gradient(135deg,rgba(245,166,35,.18),rgba(245,166,35,.05));border:1.5px solid var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:16px;color:var(--accent);flex-shrink:0;font-variant-numeric:tabular-nums;}
-  .p90-journey-line{width:1.5px;flex:1;background:var(--border);margin-top:8px;}
-  .p90-journey-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;flex:1;align-self:flex-start;}
-  .p90-journey-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:2px;}
-  .p90-journey-en{font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin:0;}
-  .p90-journey-days{font-size:12px;color:var(--blue);font-weight:700;}
-  .p90-journey-ar{font-size:18px;font-weight:800;color:var(--text);margin:0 0 2px;}
-  .p90-journey-body{color:var(--text-dim);font-size:15px;line-height:1.7;margin:0;}
 
   .p90-faq-wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
   .p90-faq-item{background:var(--surface);border:1px solid var(--border-soft);border-radius:10px;overflow:hidden;transition:border-color .14s;}
@@ -314,54 +256,20 @@
   @media (max-width:800px){.p90-hero{padding:32px 20px 48px;}.p90-hero-col{flex-basis:100%;text-align:center;}.p90-h1{font-size:36px;margin:20px 0 14px;line-height:1.3;}.p90-hero-sub{margin-bottom:26px;}}
   @media (min-width:801px){.p90-h1{font-size:54px;line-height:1.25;}}
 
-  .p90-week{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:right;}
-  .p90-week-title{margin:0 0 14px;font-size:18px;font-weight:800;line-height:1.5;}
-  .p90-week-ctrl{display:flex;flex-wrap:wrap;gap:10px 20px;margin-bottom:16px;}
-  .p90-seg{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--text-muted);}
-  .p90 .p90-seg button{min-width:44px;height:44px;border-radius:9px;border:1px solid var(--border);font-weight:800;font-size:15px;color:var(--text-muted);}
-  .p90 .p90-seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0B0500;}
-  .p90-grid{display:grid;grid-template-columns:44px repeat(24,minmax(0,1fr));gap:3px;align-items:center;}
-  .p90-grid b{font-size:13px;font-weight:700;color:var(--text-dim);line-height:1.2;}
-  .p90-grid i{display:block;aspect-ratio:1/1.5;border-radius:2px;background:#4479B3;}
-  .p90-grid i.sl{background:#10213A;} .p90-grid i.wk{background:#1D4270;}
-  .p90-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0;font-size:13px;color:var(--text-muted);}
-  .p90-key span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--c);margin-left:6px;vertical-align:-1px;}
-  .p90-week-out{display:flex;align-items:center;gap:14px;padding-top:14px;border-top:1px solid var(--border-soft);}
-  .p90-week-out strong{font-family:var(--font-display);font-size:36px;line-height:1;color:var(--accent);font-weight:900;direction:ltr;}
-  .p90-week-out p{margin:0;font-size:15px;line-height:1.6;color:var(--text-muted);}
-
   .p90-who{display:grid;grid-template-columns:1fr;gap:14px;}
   @media (min-width:801px){.p90-who{grid-template-columns:repeat(3,1fr);gap:18px;}}
   .p90-who article{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px;}
   .p90-who h3{margin:0 0 6px;font-size:20px;font-weight:900;}
-  .p90-who q{display:block;quotes:"«" "»";color:var(--text-dim);font-size:15px;margin-bottom:12px;}
   .p90-who p{margin:0;color:var(--text-muted);font-size:16px;}
-  .p90-not{margin:26px auto 0;max-width:720px;text-align:center;font-size:17px;color:var(--text-muted);}
-  .p90-not strong{color:var(--text);}
-
-  .p90-diff{width:100%;border-collapse:collapse;max-width:960px;margin:0 auto;table-layout:fixed;}
-  .p90-diff th{padding:12px 14px;text-align:right;font-size:16px;font-weight:800;color:var(--text-dim);}
-  .p90-diff td{padding:16px 14px;font-size:16px;line-height:1.6;color:var(--text-dim);border-top:1px solid var(--border-soft);vertical-align:top;}
-  .p90-diff th:last-child{color:#0B0500;background:var(--accent);border-radius:12px 12px 0 0;}
-  .p90-diff td:last-child{color:var(--text);font-weight:700;background:rgba(245,166,35,.09);border-color:rgba(245,166,35,.22);}
-  @media (max-width:600px){.p90-diff td,.p90-diff th{padding:12px 10px;font-size:15px;}}
-
-  .p90-dayrow{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;}
-  .p90-dayrow>*{min-width:0;}
-  @media (min-width:801px){.p90-dayrow{grid-template-columns:1fr 400px;gap:64px;}.p90-dayrow .p90-section-head{align-items:flex-start;text-align:right;}.p90-dayrow .p90-section-sub{text-align:right;}}
-  .p90-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
-  @media (min-width:801px){.p90-tabs{justify-content:flex-start;}}
-  .p90 .p90-tabs button{padding:0 18px;height:46px;border-radius:999px;border:1px solid var(--border);font-weight:800;font-size:15px;color:var(--text-muted);}
-  .p90 .p90-tabs button[aria-pressed="true"]{border-color:var(--accent);background:rgba(245,166,35,.12);color:var(--accent);}
-  .p90-phone{width:100%;max-width:380px;margin:0 auto;border-radius:38px;padding:10px;background:#1b2b45;box-shadow:0 30px 60px rgba(0,0,0,.5);}
-  .p90-screen{border-radius:29px;padding:24px 16px 20px;background:linear-gradient(200deg,#4a2c2c 0%,#122a55 26%,#050d1c 72%);}
-  .p90-screen h3{margin:0 4px 14px;font-size:20px;font-weight:900;}
-  .p90-screen ol{list-style:none;margin:0;padding:0;display:grid;gap:9px;}
-  .p90-screen li{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;padding:11px 14px;border-radius:14px;background:rgba(16,30,54,.85);border:1px solid #223c61;}
-  .p90-screen li.now{background:linear-gradient(200deg,#5a3430,#1a3767);border-color:#FF6B2B;}
-  .p90-screen time{font-size:14px;font-weight:700;color:#8FB8F5;direction:ltr;text-align:right;}
-  .p90-screen b{display:block;font-size:16px;line-height:1.4;} .p90-screen small{display:block;font-size:13px;color:#B9C6D8;line-height:1.5;}
-  .p90-sample{text-align:center;font-size:13px;color:var(--text-dim);margin:12px 0 0;}
+  .p90-hero-phone{flex:0 1 340px;margin:0 auto;}
+  .p90-phone{max-width:320px;margin:0 auto;padding:8px;border-radius:40px;background:#22344f;box-shadow:0 30px 60px rgba(0,0,0,.5);}
+  .p90 .p90-phone img{width:100%;height:auto;border-radius:32px;}
+  @media (min-width:801px){.p90-hero{padding:56px 24px 72px;}.p90-hero-inner{max-width:1080px;}.p90-phone{max-width:300px;}}
+  .p90-shots{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 16px;}
+  .p90-shots figure{flex:0 0 min(270px,74vw);margin:0;scroll-snap-align:center;}
+  .p90-shots figcaption{margin-top:16px;text-align:center;font-size:16px;line-height:1.6;color:var(--text-muted);}
+  .p90-shots b{display:block;font-size:20px;color:var(--text);}
+  @media (min-width:900px){.p90-shots{justify-content:center;gap:56px;overflow:visible;}.p90-shots figure{flex-basis:270px;}}
 
   .p90-storyrow{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;}
   @media (min-width:801px){.p90-storyrow{grid-template-columns:minmax(0,480px) 1fr;gap:56px;}}
@@ -369,13 +277,11 @@
   .p90-storytext p{margin:0 0 14px;font-size:17px;line-height:1.9;color:var(--text-muted);}
   .p90-storytext p.big{font-size:21px;font-weight:800;color:var(--text);line-height:1.6;}
 
-  .p90-steps{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:1fr;gap:12px;}
+  .p90-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:12px;}
   @media (min-width:640px){.p90-steps{grid-template-columns:repeat(2,1fr);}}
   @media (min-width:1000px){.p90-steps{grid-template-columns:repeat(4,1fr);}}
   .p90-steps li{padding:18px;border-radius:14px;background:var(--surface);border:1px solid var(--border);}
   .p90-steps b{display:block;font-size:18px;font-weight:800;margin-bottom:4px;} .p90-steps span{font-size:15px;color:var(--text-muted);line-height:1.7;}
-  .p90-h3{text-align:center;font-size:22px;font-weight:800;margin:0 0 22px;}
-  .p90-compare th:last-child{white-space:nowrap;}
   @media (min-width:900px){.p90-plans{flex-direction:row;align-items:stretch;max-width:960px;}.p90-plan{flex:1 1 0;display:flex;flex-direction:column;}.p90-plan-pricebox{margin-top:auto;}}
 </style>
 
@@ -391,8 +297,7 @@
       </a>
       <nav class="p90-nav-desktop">
         <a href="#who">لمين</a>
-        <a href="#system">الفرق</a>
-        <a href="#day">يومك معايا</a>
+        <a href="#app">التطبيق</a>
         <a href="#results">قصتي</a>
         <a href="#pricing">الباقات</a>
         <a href="#faq">الأسئلة</a>
@@ -402,8 +307,7 @@
     </div>
     <div class="p90-mobmenu" id="mobMenu">
       <a href="#who">لمين</a>
-        <a href="#system">الفرق</a>
-        <a href="#day">يومك معايا</a>
+        <a href="#app">التطبيق</a>
         <a href="#results">قصتي</a>
         <a href="#pricing">الباقات</a>
         <a href="#faq">الأسئلة</a>
@@ -416,24 +320,13 @@
       <div class="p90-hero-col">
         <div class="p90-badge"><span class="p90-badge-dot"></span><span>متابعة أونلاين 90 يوم، والأماكن محدودة</span></div>
         <h1 class="p90-h1">مش هغيّر جسمك بس، <span class="p90-accent-grad" style="font-size:1em;">هغيّر يومك.</span></h1>
-        <p class="p90-hero-sub">للطالب والموظف وكل واحد وقته ضيق. تمرين على قد وقتك، أكل من غير حرمان، ونوم وعادات بتثبت. الرياضة تبقى جزء من يومك، مش حاجة زيادة عليه.</p>
+        <p class="p90-hero-sub">تمرين وأكل ونوم وعادات، على قد وقتك. للطالب والموظف وكل واحد يومه زحمة.</p>
         <div class="p90-hero-ctas">
           <a class="p90-btn p90-btn-primary" href="#pricing">ابدأ رحلتك <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></a>
-          <a class="p90-btn p90-btn-ghost" href="#day">شوف يومك هيبقى إزاي</a>
+          <a class="p90-btn p90-btn-ghost" href="#app">شوف التطبيق</a>
         </div>
       </div>
-      <div class="p90-hero-col">
-        <div class="p90-week">
-          <h2 class="p90-week-title">التمرين بيضيّع وقتك؟ تعالى نحسبها.</h2>
-          <div class="p90-week-ctrl">
-            <div class="p90-seg" id="wkDays" role="group" aria-label="كام يوم في الأسبوع"><span>أيام</span></div>
-            <div class="p90-seg" id="wkMins" role="group" aria-label="مدة التمرينة بالدقيقة"><span>دقايق</span></div>
-          </div>
-          <div class="p90-grid" id="wkGrid" role="img" aria-label="أسبوع كامل مقسوم ساعات، ووقت التمرين فيه جزء صغير جداً"></div>
-          <div class="p90-key"><span style="--c:#10213A">نوم</span><span style="--c:#1D4270">شغل أو دراسة</span><span style="--c:#4479B3">باقي يومك</span><span style="--c:#F5A623">تمرين</span></div>
-          <div class="p90-week-out" aria-live="polite"><strong id="wkPct"></strong><p id="wkText"></p></div>
-        </div>
-      </div>
+      <div class="p90-hero-phone"><div class="p90-phone"><img src="app/home.webp" width="640" height="1385" alt="الشاشة الرئيسية في تطبيق PRIME: الصلاة والتمرين والأكل في يوم واحد"></div></div>
     </div>
   </section>
 
@@ -441,52 +334,24 @@
     <div class="p90-section-inner">
       <div class="p90-section-head"><h2 class="p90-h2">أنهي واحد فيهم إنت؟</h2></div>
       <div class="p90-who">
-        <article><h3>الطالب</h3><q>عندي محاضرات ومذاكرة، ألحق أتمرن إمتى؟</q><p>جدولك بيمشي مع محاضراتك، وبيخف في الامتحانات بدل ما يقف.</p></article>
-        <article><h3>الموظف</h3><q>برجع من الشغل مفيش فيا نفس.</q><p>بنبدأ من نومك وأكلك وحركتك، وبعدها تمرين قصير في وقت ثابت تقدر عليه.</p></article>
-        <article><h3>اللي كل مرة بيبدأ ويوقف</h3><q>أسبوعين حماس، وبعدها برجع لنقطة الصفر.</q><p>المشكلة مش في إرادتك، الخطة كانت أكبر من يومك. هنبدأ بأقل حاجة تقدر تثبت عليها ونزوّد.</p></article>
+        <article><h3>طالب</h3><p>جدولك بيمشي مع محاضراتك، وبيخف في الامتحانات بدل ما يقف.</p></article>
+        <article><h3>موظف</h3><p>تمرين قصير في وقت ثابت، وأكل ونوم يرجّعولك طاقتك بعد الشغل.</p></article>
+        <article><h3>كل مرة بتبدأ وتوقف</h3><p>بنبدأ بأقل حاجة تقدر تثبت عليها، وبعدها نزوّد.</p></article>
       </div>
-      <p class="p90-not">لو هدفك <strong>شكل جسم وبس</strong>، فده مش مكانك. الجسم الأحسن هييجي، بس هو النتيجة مش الهدف.</p>
     </div>
   </section>
 
-  <section id="system" class="p90-section">
+  <section id="app" class="p90-section">
     <div class="p90-section-inner">
       <div class="p90-section-head">
         <h2 class="p90-h2">التمرين بيتفصّل على يومك، مش يومك على التمرين.</h2>
-        <p class="p90-section-sub">ده الفرق بين إنك تاخد جدول، وإنك تبني نظام تعيش بيه.</p>
+        <p class="p90-section-sub">نظامك كله في تطبيق PRIME، وأنا بتابعك من عليه.</p>
       </div>
-      <table class="p90-diff">
-        <thead><tr><th>جدول تمرين ودايت وخلاص</th><th>المتابعة معايا</th></tr></thead>
-        <tbody>
-          <tr><td>خطة ثابتة، ويومك هو اللي يتظبط عليها</td><td>بنبدأ من مواعيدك ونومك، والخطة تتبني عليهم</td></tr>
-          <tr><td>أكل محدد، يا تلتزم بيه يا تبوّظ الدايت</td><td>نظام مرن، تبدّل أي أكلة بأكلة زيها</td></tr>
-          <tr><td>بيقيس وزنك وشكلك بس</td><td>بنتابع النوم والطاقة والتمرين والأكل والعادات</td></tr>
-          <tr><td>ملفات وصور تتوه في الموبايل</td><td>تطبيق واحد بيقولك الحاجة الجاية في يومك</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section id="day" class="p90-section p90-section-alt">
-    <div class="p90-section-inner p90-dayrow">
-      <div>
-        <div class="p90-section-head">
-          <h2 class="p90-h2">يومك كله في تطبيق واحد</h2>
-          <p class="p90-section-sub">تمرينك وأكلك، وصلاتك وأذكارك، وعاداتك ومهامك. تفتحه يقولك الحاجة الجاية بس، وكل يوم تلتزم فيه بيتحسب لك.</p>
-        </div>
-        <div class="p90-tabs" id="dayTabs" role="group" aria-label="اختار يوم"></div>
+      <div class="p90-shots" tabindex="0" role="group" aria-label="صور من التطبيق">
+        <figure><div class="p90-phone"><img src="app/food.webp" width="640" height="1385" alt="شاشة الأكل: السعرات والبروتين ووجبات اليوم" loading="lazy"></div><figcaption><b>أكلك</b>وجباتك جاهزة، وتبدّل أي أكلة بأكلة زيها.</figcaption></figure>
+        <figure><div class="p90-phone"><img src="app/train.webp" width="640" height="1385" alt="شاشة التمرين: الأوزان والعدات وآخر مرة" loading="lazy"></div><figcaption><b>تمرينك</b>تعرف تلعب إيه وبكام، وآخر مرة عملت كام.</figcaption></figure>
+        <figure><div class="p90-phone"><img src="app/report.webp" width="640" height="1385" alt="تقرير الأسبوع: الالتزام والوزن والنوم" loading="lazy"></div><figcaption><b>أسبوعك</b>تقرير بالتزامك ووزنك ونومك، وردّي عليه.</figcaption></figure>
       </div>
-      <div>
-        <div class="p90-phone"><div class="p90-screen"><h3 id="dayTitle"></h3><ol id="dayList"></ol></div></div>
-        <p class="p90-sample">يوم للتوضيح. مواعيدك إنت بتتحدد معاك.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="p90-section">
-    <div class="p90-section-inner">
-      <div class="p90-section-head"><h2 class="p90-h2">أربع حاجات بنشتغل عليها مع بعض</h2></div>
-      <div class="p90-pillars" id="pillarsGrid"></div>
     </div>
   </section>
 
@@ -509,9 +374,7 @@
       </div>
       <div class="p90-storytext">
         <p class="big">أنا عمار. بدأت وأنا بدرس هندسة، مفيش لياقة، وطاقتي على مدار اليوم صفر.</p>
-        <p>المشكلة مكنتش في شكل جسمي بس. كنت بضيّع وقت كتير ومعنديش روتين صحي. جربت وغلطت واتعلمت.</p>
-        <p>اللي اتغيّر مش الشكل بس: عقليتي ولياقتي ومرونتي ومستواي الرياضي. والأهم إن التمرين مجاش على دراستي، بالعكس ساعدني فيها.</p>
-        <p>دلوقتي بنقلك اللي نجح معايا، عشان متضيعش وقتك في اللي منجحش.</p>
+        <p>اللي اتغيّر مش الشكل بس: عقليتي ولياقتي ومستواي الرياضي. والأهم إن التمرين مجاش على دراستي، بالعكس ساعدني فيها.</p>
         <a class="p90-btn p90-btn-ghost" href="#pricing">جه دورك تكتب قصتك <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></a>
       </div>
       </div>
@@ -523,12 +386,10 @@
       <div class="p90-section-head"><h2 class="p90-h2">هنمشي مع بعض إزاي</h2></div>
       <ol class="p90-steps">
         <li><b>تشترك</b><span>تختار باقتك وتبعت الإيصال على واتساب.</span></li>
-        <li><b>تحكيلي عن يومك</b><span>فورم عن مواعيدك ونومك وأكلك وهدفك وتمرينك قبل كده.</span></li>
-        <li><b>تستلم نظامك</b><span>التمرين والأكل على التطبيق خلال 72 ساعة من الفورم.</span></li>
-        <li><b>نتابع ونعدّل</b><span>تقرير كل أسبوع وكل شهر، والخطة تتغير لما ظروفك تتغير.</span></li>
+        <li><b>تحكيلي عن يومك</b><span>فورم عن مواعيدك وأكلك ونومك وهدفك.</span></li>
+        <li><b>تستلم نظامك</b><span>على التطبيق خلال 72 ساعة من الفورم.</span></li>
+        <li><b>نتابع ونعدّل</b><span>لما ظروفك تتغير، الخطة تتغير معاها.</span></li>
       </ol>
-      <h3 class="p90-h3">وده اللي بيحصل في الـ 90 يوم</h3>
-      <div class="p90-journey-wrap" id="journeyList"></div>
     </div>
   </section>
 
@@ -586,12 +447,6 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
           </a>
         </div>
-      </div>
-      <div class="p90-compare-wrap">
-        <table class="p90-compare">
-          <thead><tr><th>الميزة</th><th>LITE</th><th>PRIME 90</th></tr></thead>
-          <tbody id="compareBody"></tbody>
-        </table>
       </div>
     </div>
   </section>
@@ -665,111 +520,8 @@
 
 <script>
 (function(){
-  var svgNS = "http://www.w3.org/2000/svg";
-  function icon(name, size, color){
-    var defs = {
-      dumbbell:[['path',{d:'M6.5 6.5h11'}],['path',{d:'M6.5 17.5h11'}],['rect',{x:2,y:9,width:3,height:6,rx:1}],['rect',{x:19,y:9,width:3,height:6,rx:1}],['rect',{x:5,y:7,width:2,height:10}],['rect',{x:17,y:7,width:2,height:10}]],
-      salad:[['path',{d:'M7 21h10'}],['path',{d:'M5 21a2 2 0 0 1-2-2v-1h18v1a2 2 0 0 1-2 2'}],['path',{d:'M3 18a9 9 0 0 1 18 0'}],['circle',{cx:9,cy:13,r:1.5}],['circle',{cx:14,cy:11,r:1.5}]],
-      'trending-up':[['polyline',{points:'23 6 13.5 15.5 8.5 10.5 1 18'}],['polyline',{points:'17 6 23 6 23 12'}]],
-      calendar:[['rect',{x:3,y:4,width:18,height:18,rx:2}],['line',{x1:16,y1:2,x2:16,y2:6}],['line',{x1:8,y1:2,x2:8,y2:6}],['line',{x1:3,y1:10,x2:21,y2:10}]],
-      zap:[['polygon',{points:'13 2 3 14 12 14 11 22 21 10 12 10 13 2'}]],
-      clock:[['circle',{cx:12,cy:12,r:10}],['polyline',{points:'12 6 12 12 16 14'}]],
-      users:[['path',{d:'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2'}],['circle',{cx:9,cy:7,r:4}],['path',{d:'M23 21v-2a4 4 0 0 0-3-3.87'}],['path',{d:'M16 3.13a4 4 0 0 1 0 7.75'}]],
-      star:[['polygon',{points:'12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2'}]],
-      moon:[['path',{d:'M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z'}]],
-      brain:[['path',{d:'M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.46 2.5 2.5 0 0 1-1.99-3 2.5 2.5 0 0 1-1.21-4.58A2.5 2.5 0 0 1 5.5 8.5a2.5 2.5 0 0 1 4-2Z'}],['path',{d:'M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.46 2.5 2.5 0 0 0 1.99-3 2.5 2.5 0 0 0 1.21-4.58A2.5 2.5 0 0 0 18.5 8.5a2.5 2.5 0 0 0-4-2Z'}]]
-    };
-    var fillIcons = {star:true};
-    var svg = document.createElementNS(svgNS,'svg');
-    svg.setAttribute('width',size); svg.setAttribute('height',size); svg.setAttribute('viewBox','0 0 24 24');
-    svg.setAttribute('fill', fillIcons[name] ? color : 'none');
-    svg.setAttribute('stroke', color); svg.setAttribute('stroke-width','2');
-    svg.setAttribute('stroke-linecap','round'); svg.setAttribute('stroke-linejoin','round');
-    (defs[name]||[]).forEach(function(p){
-      var el = document.createElementNS(svgNS, p[0]);
-      Object.keys(p[1]).forEach(function(k){ el.setAttribute(k, p[1][k]); });
-      svg.appendChild(el);
-    });
-    return svg;
-  }
-
-  var pillars = [
-    {icon:['dumbbell','#F5A623'],en:'BODY',ar:'جسمك',body:'عضل أقوى ودهون أقل، من غير حرمان.'},
-    {icon:['trending-up','#F5A623'],en:'PERFORMANCE',ar:'مستواك الرياضي',body:'قوة ومرونة وتحمّل.'},
-    {icon:['moon','#F5A623'],en:'LIFESTYLE',ar:'يومك وعاداتك',body:'نوم وأكل وروتين منظم.'},
-    {icon:['brain','#F5A623'],en:'FOCUS',ar:'تركيزك وإنتاجيتك',body:'طاقة تكفي شغلك ودراستك لآخر اليوم.'}
-  ];
-  var pillarsGrid = document.getElementById('pillarsGrid');
-  pillars.forEach(function(p){
-    var card = document.createElement('div'); card.className='p90-pillar';
-    var iconBox = document.createElement('div'); iconBox.className='p90-pillar-icon';
-    iconBox.appendChild(icon(p.icon[0],22,p.icon[1]));
-    var en = document.createElement('h3'); en.className='p90-pillar-en'; en.textContent=p.en;
-    var ar = document.createElement('div'); ar.className='p90-pillar-ar'; ar.textContent=p.ar;
-    var body = document.createElement('p'); body.className='p90-pillar-body'; body.textContent=p.body;
-    card.appendChild(iconBox); card.appendChild(en); card.appendChild(ar); card.appendChild(body);
-    pillarsGrid.appendChild(card);
-  });
-
-  var comparison = [
-    {label:'جدول تمرين جيم ولياقة ومرونة', basic:true},
-    {label:'نظام غذائي مرن', basic:true},
-    {label:'تطبيق PRIME لتتبع يومك وعاداتك', basic:true},
-    {label:'تقارير أسبوعية وشهرية', basic:true},
-    {label:'رد يومي على أسئلتك', basic:false},
-    {label:'مكالمة شهرية لتعديل الخطط', basic:false}
-  ];
-  var compareBody = document.getElementById('compareBody');
-  function simpleMark(ok, color){
-    var svg = document.createElementNS(svgNS,'svg');
-    svg.setAttribute('width','16'); svg.setAttribute('height','16'); svg.setAttribute('viewBox','0 0 24 24');
-    svg.setAttribute('fill','none'); svg.setAttribute('stroke', color); svg.setAttribute('stroke-width','2');
-    svg.setAttribute('stroke-linecap','round'); svg.setAttribute('stroke-linejoin','round');
-    if(ok){
-      var poly = document.createElementNS(svgNS,'polyline'); poly.setAttribute('points','20 6 9 17 4 12'); svg.appendChild(poly);
-    } else {
-      svg.setAttribute('opacity','.4');
-      var l1 = document.createElementNS(svgNS,'line'); l1.setAttribute('x1','18');l1.setAttribute('y1','6');l1.setAttribute('x2','6');l1.setAttribute('y2','18');
-      var l2 = document.createElementNS(svgNS,'line'); l2.setAttribute('x1','6');l2.setAttribute('y1','6');l2.setAttribute('x2','18');l2.setAttribute('y2','18');
-      svg.appendChild(l1); svg.appendChild(l2);
-    }
-    return svg;
-  }
-  comparison.forEach(function(row){
-    var tr = document.createElement('tr');
-    var tdLabel = document.createElement('td'); tdLabel.textContent = row.label;
-    var tdBasic = document.createElement('td'); tdBasic.appendChild(simpleMark(row.basic, row.basic ? '#2CCB82' : '#FF4D5E'));
-    var tdPrime = document.createElement('td'); tdPrime.appendChild(simpleMark(true, '#F5A623'));
-    tr.appendChild(tdLabel); tr.appendChild(tdBasic); tr.appendChild(tdPrime);
-    compareBody.appendChild(tr);
-  });
-
-  var journey = [
-    {num:'01', en:'FOUNDATION', ar:'التأسيس', days:'يوم 1–30', body:'نثبّت مواعيدك: نوم وأكل وحركة، وتتعلم التمرين صح.'},
-    {num:'02', en:'BUILD', ar:'التصعيد', days:'يوم 31–60', body:'الروتين ثبت، ف نزوّد الأحمال واللياقة والمرونة.'},
-    {num:'03', en:'PRIME', ar:'الذروة', days:'يوم 61–90', body:'أعلى مستوى ليك، ونظام تقدر تكمّل بيه لوحدك.'}
-  ];
-  var journeyList = document.getElementById('journeyList');
-  journey.forEach(function(ph){
-    var item = document.createElement('div'); item.className='p90-journey-item';
-    var marker = document.createElement('div'); marker.className='p90-journey-marker';
-    var num = document.createElement('div'); num.className='p90-journey-num'; num.textContent=ph.num;
-    var line = document.createElement('div'); line.className='p90-journey-line';
-    marker.appendChild(num); marker.appendChild(line);
-    var card = document.createElement('div'); card.className='p90-journey-card';
-    var head = document.createElement('div'); head.className='p90-journey-head';
-    var en = document.createElement('h3'); en.className='p90-journey-en'; en.textContent=ph.en;
-    var days = document.createElement('span'); days.className='p90-journey-days'; days.textContent=ph.days;
-    head.appendChild(en); head.appendChild(days);
-    var ar = document.createElement('div'); ar.className='p90-journey-ar'; ar.textContent=ph.ar;
-    var body = document.createElement('p'); body.className='p90-journey-body'; body.textContent=ph.body;
-    card.appendChild(head); card.appendChild(ar); card.appendChild(body);
-    item.appendChild(marker); item.appendChild(card);
-    journeyList.appendChild(item);
-  });
-
   var faqs = [
-    {q:'مشغول ومش هلحق؟', a:'في الحقيقة ده سبب إنك تبدأ، مش سبب إنك تأجل. 3 تمرينات في الأسبوع، كل واحدة نص ساعة، يعني أقل من 1% من أسبوعك. والخطة بتتبني على مواعيد شغلك أو دراستك، وبتتعدل لما يومك يتغير.'},
+    {q:'مشغول ومش هلحق؟', a:'في الحقيقة ده سبب إنك تبدأ، مش سبب إنك تأجل. الخطة بتتبني على مواعيد شغلك أو دراستك، وبتتعدل لما يومك يتغير.'},
     {q:'جربت كوتشات قبل كده ومكملتش؟', a:'غالباً الخطة كانت حلوة بس مش على قد يومك. هنا الجداول جزء من الخدمة مش كلها. الأساس إن كل حاجة متفصّلة على ظروفك ومرنة، ف لما الدنيا تزحم بنعدّل الخطة بدل ما توقف.'},
     {q:'لازم جيم؟', a:'لأ. بتقولّي في الفورم المتاح عندك، جيم أو بيت أو جري، والتمرين بيتبني عليه.'},
     {q:'لازم أوزن أكلي وأحسب سعرات؟', a:'نظامك بيوصلك جاهز بالكميات، وتقدر تبدّل أي أكلة بأكلة زيها من التطبيق. حساب السعرات اختياري.'},
@@ -1043,67 +795,6 @@
     var plan = PLANS[currentPlan];
     track('Lead', {content_name: planLabel(plan), value: plan.price, currency: 'EGP'});
   });
-})();
-</script>
-<script>
-(function(){
-  var DAYS = ['سبت','حد','اتنين','تلات','أربع','خميس','جمعة'];
-  var PICK = {2:[0,3],3:[0,2,4],4:[0,1,3,4],5:[0,1,2,4,5]};
-  var days = 3, mins = 30;
-  var grid = document.getElementById('wkGrid');
-  function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; }
-  function choices(id, values, get, set){
-    var box = document.getElementById(id);
-    values.forEach(function(v){
-      var b = el('button', '', String(v)); b.type = 'button';
-      b.addEventListener('click', function(){ set(v); draw(); });
-      box.appendChild(b);
-    });
-    return function(){ box.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(get()) === b.textContent ? 'true' : 'false'); }); };
-  }
-  var markDays = choices('wkDays', [2,3,4,5], function(){ return days; }, function(v){ days = v; });
-  var markMins = choices('wkMins', [30,45,60], function(){ return mins; }, function(v){ mins = v; });
-  function draw(){
-    grid.textContent = '';
-    DAYS.forEach(function(name, d){
-      grid.appendChild(el('b', '', name));
-      for(var h = 0; h < 24; h++){
-        var c = el('i', (h < 7 || h === 23) ? 'sl' : (d > 0 && d < 6 && h >= 9 && h < 17) ? 'wk' : '');
-        if(h === 19 && PICK[days].indexOf(d) > -1) c.style.background = 'linear-gradient(to left, #F5A623 ' + (mins/60*100) + '%, #4479B3 0)';
-        grid.appendChild(c);
-      }
-    });
-    var total = days * mins, h = Math.floor(total/60), m = total % 60;
-    var hours = h === 0 ? '' : h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : h + ' ساعات';
-    var rest = m === 0 ? '' : m === 30 ? 'نص' : m === 15 ? 'ربع' : m === 45 ? '45 دقيقة' : m + ' دقيقة';
-    document.getElementById('wkPct').textContent = (total/10080*100).toFixed(1) + '%';
-    document.getElementById('wkText').textContent = 'من أسبوعك بس. يعني ' + hours + (rest ? ' و' + rest : '') + ' تمرين من 168 ساعة.';
-    markDays(); markMins();
-  }
-  draw();
-
-  var PLANS = [
-    {tab:'يوم طالب', rows:[['7:00','تشيك إن الصبح','نمت قد إيه، وطاقتك عاملة إيه'],['7:30','الفطار','من نظامك، وتقدر تبدّله'],['12:30','صلاة الضهر','وسناك بين المحاضرات'],['5:00','تمرين النهارده','45 دقيقة، والأوزان متسجلة',1],['8:00','مذاكرة','مهمة إنت حاططها ليومك'],['11:00','أذكار المساء وتقفل يومك','يوم كمان اتحسب لك']]},
-    {tab:'يوم موظف', rows:[['6:30','تشيك إن الصبح','نمت قد إيه، وطاقتك عاملة إيه'],['7:00','الفطار','قبل ما تنزل الشغل'],['3:00','الغدا','من نظامك، أو أكلة زيه في الشغل'],['7:00','تمرين النهارده','45 دقيقة وتكون خلصت',1],['9:30','قراية 10 صفحات','عادة إنت اخترتها'],['11:00','أذكار المساء وتقفل يومك','يوم كمان اتحسب لك']]},
-    {tab:'يوم زحمة', rows:[['7:00','تشيك إن الصبح','نومك كان قليل، سجّله'],['7:30','الفطار','أسرع اختيار في نظامك'],['2:00','مشي في البريك','حركة بدل ما اليوم يضيع',1],['8:00','العشا','بدّله باللي موجود في البيت'],['10:30','التمرين اتنقل','ليوم تاني في نفس الأسبوع'],['11:00','نوم بدري','عشان بكرة يبقى أحسن']]}
-  ];
-  var tabs = document.getElementById('dayTabs'), list = document.getElementById('dayList');
-  function show(i){
-    document.getElementById('dayTitle').textContent = PLANS[i].tab;
-    tabs.querySelectorAll('button').forEach(function(b, n){ b.setAttribute('aria-pressed', n === i ? 'true' : 'false'); });
-    list.textContent = '';
-    PLANS[i].rows.forEach(function(r){
-      var li = el('li', r[3] ? 'now' : ''), box = el('div');
-      box.appendChild(el('b', '', r[1])); box.appendChild(el('small', '', r[2]));
-      li.appendChild(el('time', '', r[0])); li.appendChild(box); list.appendChild(li);
-    });
-  }
-  PLANS.forEach(function(p, i){
-    var b = el('button', '', p.tab); b.type = 'button';
-    b.addEventListener('click', function(){ show(i); });
-    tabs.appendChild(b);
-  });
-  show(0);
 })();
 </script>
 </body>
