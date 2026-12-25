@@ -63,7 +63,7 @@
   *,*::before,*::after{box-sizing:border-box;}
   .p90{
     background:var(--bg); color:var(--text); font-family:var(--font-body); font-weight:500;
-    line-height:1.7; position:relative; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+    line-height:1.7; position:relative; overflow-x:hidden; overflow-x:clip; -webkit-font-smoothing:antialiased;
     scroll-behavior:smooth;
   }
   .p90 img{max-width:100%;display:block;}
@@ -185,7 +185,7 @@
 
   .p90 a.p90-btn-primary,.p90 .p90-plan-prime .p90-plan-cta{color:#0B0500;}
 
-  .p90-hero{position:relative;overflow:hidden;text-align:center;padding:48px 20px 0;background:radial-gradient(90% 60% at 68% 100%,rgba(245,166,35,.30),rgba(245,166,35,.07) 45%,transparent 75%),linear-gradient(#010B18,#0A1A33);}
+  .p90-hero{position:relative;overflow:hidden;text-align:center;padding:48px 20px 0;background:radial-gradient(90% 60% at 68% 100%,rgba(245,166,35,.30),rgba(245,166,35,.07) 45%,transparent 75%),linear-gradient(rgba(1,11,24,.6),transparent);}
   .p90-h1{font-weight:900;font-size:clamp(40px,11vw,76px);line-height:1.22;margin:0 auto 18px;text-wrap:balance;}
   .p90-hero-sub{max-width:560px;margin:0 auto 32px;font-size:clamp(17px,4.6vw,20px);line-height:1.8;color:var(--text-muted);text-wrap:balance;}
   .p90-hero-ctas{display:flex;flex-direction:column;align-items:center;gap:12px;}
@@ -201,7 +201,6 @@
   .p90-arc .near span{left:-10px;}
   .p90-arc .arc-m{display:none;}
   .p90-arc .now{color:var(--text);font-size:19px;font-weight:900;padding-top:30px;}
-  .p90-arc .now::before{top:-22px;width:44px;height:44px;margin-left:-22px;border:0;background:linear-gradient(135deg,#FFC866,var(--accent-dark));box-shadow:0 0 0 10px rgba(245,166,35,.16),0 0 50px 14px rgba(245,166,35,.4);}
 
   @media (max-width:640px){
     .p90-hero{padding-top:36px;}
@@ -214,12 +213,11 @@
     .p90-arc li.in-r:not(.near) span{left:-9px;top:5px;}
     .p90-arc li.in-l span{left:9px;top:5px;}
     .p90-arc .now{font-size:17px;padding-top:26px;}
-    .p90-arc .now::before{top:-18px;width:36px;height:36px;margin-left:-18px;box-shadow:0 0 0 7px rgba(245,166,35,.16),0 0 36px 8px rgba(245,166,35,.35);}
   }
 
   .p90-section{padding:46px 20px;scroll-margin-top:64px;}
   .p90 .p90-fab-btn{background:var(--whatsapp);color:#fff;}
-  .p90-section-alt{background:var(--surface-alt);}
+  .p90-section-alt{background:linear-gradient(transparent,rgba(10,30,66,.45) 22%,rgba(4,12,28,.5) 78%,transparent);}
   .p90-section-inner{max-width:1080px;margin:0 auto;}
   .p90-section-head{text-align:center;margin:0 auto 24px;max-width:680px;}
   .p90-h2{font-weight:900;font-size:clamp(27px,7vw,40px);line-height:1.35;margin:0;text-wrap:balance;}
@@ -289,15 +287,50 @@
   .p90 .p90-faq-q{min-height:54px;padding:12px 16px;}
   .p90 .p90-faq-wrap{gap:8px;}
 
-  .p90-final{text-align:center;background:radial-gradient(80% 90% at 50% 100%,rgba(245,166,35,.26),transparent 75%),#0A1628;}
+  .p90-final{text-align:center;background:radial-gradient(80% 90% at 50% 100%,rgba(245,166,35,.34),transparent 75%);}
   .p90-final .p90-h2{max-width:760px;margin:0 auto 14px;}
   .p90-final p{margin:0 auto 22px;max-width:520px;font-size:17px;line-height:1.8;color:var(--text-muted);text-wrap:balance;}
   .p90-footer{padding:20px 20px 28px;text-align:center;}
   .p90-footer .p90-logo-en{font-size:13px;}
   .p90 .p90-footer a{display:inline-block;padding:10px;font-size:15px;color:var(--text-muted);}
+
+  /* Depth: moving light behind the page, lit edges and shadows on the cards */
+  .p90-sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(170deg,#031433,#010B18 55%,#07122B);}
+  .p90-sky i{position:absolute;width:130vmax;height:130vmax;border-radius:50%;will-change:transform;}
+  .p90-sky .blue{top:-20vmax;left:-75vmax;background:radial-gradient(closest-side,rgba(46,110,220,.42),rgba(46,110,220,.12) 55%,transparent);}
+  .p90-sky .amber{top:45vmax;right:-85vmax;background:radial-gradient(closest-side,rgba(245,140,35,.30),rgba(245,140,35,.08) 55%,transparent);}
+  .p90>section,.p90-footer{position:relative;z-index:1;}
+  .p90-who article,.p90-sys article,.p90-plan-basic,.p90-faq-item{background:linear-gradient(165deg,rgba(52,98,168,.42),rgba(13,30,58,.72) 45%,rgba(6,16,32,.86));border:1px solid rgba(120,170,240,.16);box-shadow:inset 0 1px 0 rgba(190,220,255,.22),0 2px 4px rgba(0,5,15,.4),0 24px 48px -16px rgba(0,5,15,.75);}
+  .p90-faq-item{box-shadow:inset 0 1px 0 rgba(190,220,255,.14),0 12px 24px -14px rgba(0,5,15,.7);}
+  .p90-faq-item.open{border-color:var(--accent);}
+  .p90-sys img,.p90-pics img{box-shadow:0 18px 36px -12px rgba(0,5,15,.8);}
+  .p90 .p90-sys .coach{border:0;background:radial-gradient(120% 160% at 85% 0,#FFD07A,#F5A623 45%,#DB7208);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 26px 60px -18px rgba(245,140,35,.6);}
+  .p90-plan-prime{background:radial-gradient(110% 60% at 80% 0,rgba(245,166,35,.24),transparent 70%),linear-gradient(170deg,#14294A,#071121);box-shadow:inset 0 1px 0 rgba(255,220,160,.35),0 30px 80px -20px rgba(245,140,35,.45);}
+  .p90-warning-box{background:radial-gradient(90% 120% at 50% 0,#5A1830,#24101C 75%);box-shadow:0 26px 60px -18px rgba(255,60,85,.4);}
+  @media (hover:hover){
+    .p90-who article,.p90-sys article,.p90-plan{transition:translate .3s ease;}
+    .p90-who article:hover,.p90-sys article:hover,.p90-plan:hover{translate:0 -6px;}
+  }
+
+  /* Motion: the sun crosses the day, blocks rise or drop in with the scroll direction */
+  .p90-sun{position:absolute;z-index:1;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE2A3,#FFB93F 45%,var(--accent-dark));box-shadow:0 0 0 10px rgba(245,166,35,.16),0 0 50px 14px rgba(245,166,35,.4);transform:translate(var(--sx,360px),var(--sy,108px));will-change:transform;}
+  .p90-night{position:absolute;inset:0;background:linear-gradient(#010615,rgba(1,6,21,.75) 70%,transparent);opacity:0;will-change:opacity;}
+  .p90-hero>*:not(.p90-night){position:relative;}
+  .p90-warning-box::before,.p90-warning-box::after{right:-46px;animation:p90stripes 2.4s linear infinite;}
+  @keyframes p90stripes{to{transform:translateX(-45.25px);}}
+  .p90-mv{transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.25,1);transition-delay:calc(var(--i,0)*90ms);}
+  .p90-mv.below,.p90-mv.above{opacity:0;transition-duration:0s;transition-delay:0s;}
+  .p90-mv.below{transform:translateY(48px) scale(.96);}
+  .p90-mv.above{transform:translateY(-48px) scale(.96);}
+  .p90-steps li:not(:last-child)::after{background:linear-gradient(var(--accent),var(--accent)) top right/100% 100% no-repeat var(--border);transition:background-size .8s ease calc(var(--i,0)*90ms + .3s);}
+  .p90-steps li.below:not(:last-child)::after{background-size:100% 0;}
+  @media (min-width:801px){.p90-steps li.below:not(:last-child)::after{background-size:0 100%;}}
+  @media (max-width:640px){.p90-sun{width:36px;height:36px;margin:-18px 0 0 -18px;box-shadow:0 0 0 7px rgba(245,166,35,.16),0 0 36px 8px rgba(245,166,35,.35);}}
 </style>
 
 <div class="p90" dir="rtl" lang="ar">
+
+  <div class="p90-sky" aria-hidden="true"><i class="blue"></i><i class="amber"></i></div>
 
   <header class="p90-header">
     <div class="p90-navwrap">
@@ -314,6 +347,7 @@
   </header>
 
   <section id="top" class="p90-hero">
+    <div class="p90-night" aria-hidden="true"></div>
     <h1 class="p90-h1">مش هغيّر جسمك بس،<br>هغيّر يومك.</h1>
     <p class="p90-hero-sub">نمط حياة صحي للطالب والموظف: تمرين وأكل ونوم وعادات، على قد وقتك.</p>
     <div class="p90-hero-ctas">
@@ -322,15 +356,16 @@
     </div>
     <div class="p90-arc">
       <svg class="arc-d" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <defs><linearGradient id="arcLine"><stop offset="0" stop-color="#1E3A5F"/><stop offset=".37" stop-color="#F5A623"/><stop offset="1" stop-color="#4DA8FF"/></linearGradient></defs>
-        <path d="M-10 135.2Q50 -66.4 110 135.2Z" fill="#010B18" fill-opacity=".55"/>
+        <defs><linearGradient id="arcLine"><stop offset="0" stop-color="#1E3A5F"/><stop offset=".37" stop-color="#F5A623"/><stop offset="1" stop-color="#4DA8FF"/></linearGradient><linearGradient id="arcFill" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100"><stop offset=".2" stop-color="#010B18" stop-opacity=".7"/><stop offset="1" stop-color="#010B18" stop-opacity="0"/></linearGradient></defs>
+        <path d="M-10 135.2Q50 -66.4 110 135.2Z" fill="url(#arcFill)"/>
         <path d="M-10 135.2Q50 -66.4 110 135.2" fill="none" stroke="url(#arcLine)" stroke-width="3" vector-effect="non-scaling-stroke"/>
       </svg>
       <svg class="arc-m" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <defs><linearGradient id="arcLineM"><stop offset="0" stop-color="#1E3A5F"/><stop offset=".37" stop-color="#F5A623"/><stop offset="1" stop-color="#4DA8FF"/></linearGradient></defs>
-        <path d="M-10 74.8Q50 -34.7 110 74.8V110H-10Z" fill="#010B18" fill-opacity=".55"/>
+        <defs><linearGradient id="arcLineM"><stop offset="0" stop-color="#1E3A5F"/><stop offset=".37" stop-color="#F5A623"/><stop offset="1" stop-color="#4DA8FF"/></linearGradient><linearGradient id="arcFillM" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100"><stop offset=".2" stop-color="#010B18" stop-opacity=".7"/><stop offset="1" stop-color="#010B18" stop-opacity="0"/></linearGradient></defs>
+        <path d="M-10 74.8Q50 -34.7 110 74.8V110H-10Z" fill="url(#arcFillM)"/>
         <path d="M-10 74.8Q50 -34.7 110 74.8" fill="none" stroke="url(#arcLineM)" stroke-width="3" vector-effect="non-scaling-stroke"/>
       </svg>
+      <span class="p90-sun" aria-hidden="true"></span>
       <ol aria-label="يومك من الصبح لحد النوم">
         <li class="in-r" style="--x:89%;--y:77%;--mx:87%;--my:41%"><span>تصحى فايق</span></li>
         <li class="in-r near" style="--x:64%;--y:40%;--mx:63%;--my:22.6%"><span>محاضرة<br>أو شغل</span></li>
@@ -783,6 +818,74 @@
     if (currentMethod === 'abroad') return;
     var plan = PLANS[currentPlan];
     track('Lead', {content_name: planLabel(plan), value: plan.price, currency: 'EGP'});
+  });
+})();
+</script>
+<script>
+(function(){
+  var arc = document.querySelector('.p90-arc'), sun = document.querySelector('.p90-sun');
+  var night = document.querySelector('.p90-night'), hero = document.getElementById('top');
+  var still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var START = 0.825, TRAINING = 0.3833;   // points on the arc: waking up, training
+
+  // Same curve as the two SVG paths: the phone arc is flatter.
+  function placeSun(t){
+    var phone = matchMedia('(max-width:640px)').matches, k = t * (1 - t);
+    var y = phone ? 74.8 - 219 * k : 135.2 - 403.2 * k;
+    arc.style.setProperty('--sx', (-10 + 120 * t) / 100 * arc.clientWidth + 'px');
+    arc.style.setProperty('--sy', y / 100 * arc.clientHeight + 'px');
+  }
+  if (still) {
+    placeSun(TRAINING);
+    addEventListener('resize', function(){ placeSun(TRAINING); });
+    return;
+  }
+
+  var rise = 0, queued = false;
+  var blue = document.querySelector('.p90-sky .blue'), amber = document.querySelector('.p90-sky .amber');
+  function draw(){
+    queued = false;
+    var y = Math.max(0, scrollY), page = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    var p = Math.min(1, y / page), h = Math.min(1, y / (hero.offsetHeight * 0.8));
+    if (y < hero.offsetHeight + 80) {
+      placeSun((START + (TRAINING - START) * rise) * (1 - h));
+      night.style.opacity = h * 0.85;
+    }
+    blue.style.transform = 'translate3d(' + p * 70 + 'vmax,' + p * 45 + 'vmax,0)';
+    amber.style.transform = 'translate3d(' + p * -60 + 'vmax,' + p * -75 + 'vmax,0)';
+  }
+  function queue(){ if (!queued) { queued = true; requestAnimationFrame(draw); } }
+  addEventListener('scroll', queue, {passive:true});
+  addEventListener('resize', queue);
+
+  var began = null;
+  requestAnimationFrame(function sunrise(now){
+    if (began === null) began = now;
+    var k = Math.min(1, (now - began) / 1800);
+    rise = 1 - Math.pow(1 - k, 3);
+    draw();
+    if (k < 1) requestAnimationFrame(sunrise);
+  });
+
+  if (!('IntersectionObserver' in window)) return;
+  var blocks = document.querySelectorAll('.p90-warning-box,.p90-section-head,.p90-who article,.p90-who-both,.p90-sys article,.p90-pics figure,.p90-story>p,.p90-steps li,.p90-plan,.p90-faq-item,.p90-final>*');
+  var seen = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      var c = e.target.classList;
+      if (e.isIntersecting) {
+        if (e.intersectionRatio >= 0.12) c.remove('below', 'above');
+      } else {
+        var up = e.boundingClientRect.top < 0;
+        c.toggle('above', up);
+        c.toggle('below', !up);
+      }
+    });
+  }, {threshold:[0, 0.12]});
+  blocks.forEach(function(el){
+    var row = el.matches('.p90-steps li,.p90-pics figure,.p90-plan,.p90-who article') ? [].indexOf.call(el.parentNode.children, el) : 0;
+    el.style.setProperty('--i', innerWidth > 800 || el.matches('.p90-pics figure') ? row : 0);
+    el.classList.add('p90-mv');
+    seen.observe(el);
   });
 })();
 </script>
